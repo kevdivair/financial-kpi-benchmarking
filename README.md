@@ -7,9 +7,7 @@ End-to-end financial benchmarking of 20 Indonesian life insurance companies for 
 ---
 
 ## Dashboard
-
-<!-- Add a screenshot here once uploaded, for example: -->
-<!-- ![Dashboard](Dashboard_KPI.png) -->
+<img width="1299" height="1999" alt="Dashboard_KPI" src="https://github.com/user-attachments/assets/87c75218-4a9e-46f5-9365-9ca88b576cde" />
 
 The Tableau dashboard (`Dashboard_KPI.twbx`) compares Company X against 19 competitors on six KPIs, with ranking and distance to the median shown on each KPI card.
 
