@@ -7,9 +7,12 @@ End-to-end financial benchmarking of 20 Indonesian life insurance companies for 
 ---
 
 ## Dashboard
-<img width="1299" height="1999" alt="kpi_benchmarking_dashboard" src="https://github.com/user-attachments/assets/9e76da84-b8ee-43b4-9c68-ffbd47db4b1c" />
 
-The Tableau dashboard (`kpi benchmarking dashboard.twbx`) compares Company X against 19 competitors on six KPIs, with ranking and distance to the median shown on each KPI card.
+**Live dashboard:** [Tableau Public](https://public.tableau.com/views/kpibenchmarkingdashboard/Dashboard1)
+
+<img width="1299" height="1999" alt="kpi_benchmarking_dashboard" src="https://github.com/user-attachments/assets/cae7b7fc-4775-4a53-9071-2a17799d109e" />
+
+The Tableau dashboard (`kpi_benchmarking_dashboard.twbx`) compares Company X against 19 competitors on six KPIs, with ranking and distance to the median shown on each KPI card.
 
 ## Business question
 
@@ -36,7 +39,7 @@ tabel_benchmark_2022.xlsx
         └──► 02_sql_star_schema.ipynb  SQLite star schema → SQL views → KPI Excel export
                                               │
                                               ▼
-                                  kpi benchmarking dashboard.twbx (Tableau)
+                                  kpi_benchmarking_dashboard.twbx (Tableau)
 ```
 
 1. **Python (`01_kpi_and_eda.ipynb`)**: calculates each KPI step by step, ranks the company against peers, and compares it with the median. Also includes:
@@ -46,7 +49,7 @@ tabel_benchmark_2022.xlsx
    - assert checks and `pytest` unit tests for the six KPI functions
    - peer grouping by premium size (Small, Medium, Large)
 2. **SQL (`02_sql_star_schema.ipynb`)**: loads the data into a SQLite star schema, then calculates the KPIs with SQL views.
-3. **Tableau (`kpi benchmarking dashboard.twbx`)**: the exported KPI table is the data source for the dashboard.
+3. **Tableau (`kpi_benchmarking_dashboard.twbx`)**: the exported KPI table is the data source for the dashboard.
 
 ## Star schema
 
@@ -68,7 +71,7 @@ Views: `v_data_2022`, `v_data_semua`, `v_kpi`.
 | `01_kpi_and_eda.ipynb` | KPI calculation, EDA, validation, tests, peer grouping |
 | `02_sql_star_schema.ipynb` | Star schema, SQL views, KPI export |
 | `tabel_benchmark_2022.xlsx` | Input data (20 companies, FY2022, with 2021 premium and industry total) |
-| `kpi benchmarking dashboard.twbx` | Tableau packaged workbook |
+| `kpi_benchmarking_dashboard.twbx` | Tableau packaged workbook |
 
 ## How to run
 
