@@ -90,7 +90,9 @@ Company financial reports as of 31 December 2022, and total industry premium fro
 
 ## Key Findings
 • Company X leads all 20 peers in premium growth (40.39% vs. the 1.80% peer median), showing strong sales momentum despite holding a small 0.36% market share (#15 of 20). So what: Its current sales strategy is working well and has plenty of room to scale.
+
 • Company X falls behind peers in claims ratio, spending 74.96% of its premiums on claims (#18 of 20 vs. the 42.47% peer median), which leaves little profit left over even though its expense ratio (17.87%, #12) and investment return (5.34%, #10) are close to the peer median. So what: Fixing high claim payouts is the #1 priority to improve profit margins.
+
 • Company X's solvency ratio (276.92%, #17 of 20) sits safely above the 100% OJK minimum, but being well below the 499.09% peer median shows that fast growth without lowering claims puts pressure on its backup capital. So what: Company X must retain more profit to keep its safety cushion strong as it grows.
 
 ## Notes and limitations
