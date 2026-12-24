@@ -10,7 +10,7 @@ End-to-end financial benchmarking of 20 Indonesian life insurance companies for 
 
 **Live dashboard:** [Tableau Public](https://public.tableau.com/views/kpibenchmarkingdashboard/Dashboard1)
 
-<img width="1299" height="1999" alt="kpi_benchmarking_dashboard" src="https://github.com/user-attachments/assets/cae7b7fc-4775-4a53-9071-2a17799d109e" />
+<img width="1299" height="1999" alt="kpi_dashboard_benchmarking" src="https://github.com/user-attachments/assets/1da4ad29-6937-4e0c-94cc-3152880f1ab7" />
 
 The Tableau dashboard (`kpi_benchmarking_dashboard.twbx`) compares Company X against 19 competitors on six KPIs, with ranking and distance to the median shown on each KPI card.
 
@@ -25,9 +25,9 @@ How does Company X perform against its peers on efficiency, claims, solvency, in
 | Expense ratio (Rasio Beban) | operating expenses / premium | lower |
 | Claims ratio (Rasio Klaim) | claims paid / premium | lower |
 | Solvency (RBC) | reported RBC ratio (regulatory minimum 100%) | higher |
-| Investment yield (Imbal Investasi) | investment income / investment balance | higher |
-| Premium growth (Pertumbuhan Premi) | (premium 2022 - premium 2021) / premium 2021 | higher |
+| Investment return (Imbal Investasi) | investment income / investment balance | higher |
 | Market share (Pangsa Pasar) | premium / total industry premium (AAJI) | higher |
+| Premium growth (Pertumbuhan Premi) | (premium 2022 - premium 2021) / premium 2021 | higher |
 
 ## Workflow
 
